@@ -1,0 +1,14 @@
+*.zip
+*.npz
+*.pth
+*.index
+*.csv
+*.dat
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*_backtest_results/
+!docs/*.pdf
